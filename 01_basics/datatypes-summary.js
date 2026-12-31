@@ -35,3 +35,25 @@ console.log(typeof heros);
 
 
 // https://262.ecma-international.org/5.1/#sec-11.4.3
+
+// stack (Primitive), Heap (Non_Primitive)
+
+let myInstagram = "Soham.exe"
+
+let anothername = myInstagram
+anothername = "srijjiii"
+
+console.log(myInstagram);
+console.log(anothername);
+
+let userOne = {
+    email: "user@google.com",
+    upi: "user@ybl"
+}
+
+let userTwo = userOne;
+
+userTwo.email = "sriii@microsoft.com"
+
+console.log(userOne.email);
+console.log(userTwo.email);
